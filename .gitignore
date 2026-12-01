@@ -1,0 +1,17 @@
+# Build output
+/zombie-warfare
+/tests/run_tests
+build/
+*.exe
+*.o
+*.obj
+
+# Accounts, saved games and high scores (created when you play)
+saves/
+
+# Editors and OS files
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
