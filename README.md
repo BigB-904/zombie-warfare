@@ -118,7 +118,7 @@ This is a cleaned-up version of an earlier build of the game. The gameplay idea,
 
 ## Credits
 
-Made by [BigB-904](https://github.com/BigB-904) (23i-0595).
+Made by Muhammad Bilal ([@BigB-904](https://github.com/BigB-904), 23i-0595).
 
 The font is [DejaVu Sans](https://dejavu-fonts.github.io/); its license is in `assets/fonts/DejaVu-LICENSE.txt`.
 
